@@ -1,0 +1,16 @@
+{
+  "name": "QuantLens — Institutional Portfolio Risk & Earnings Desk",
+  "short_name": "QuantLens",
+  "description": "Local-first quantitative portfolio risk, Monte Carlo, Markowitz optimizer, crash stress testing, and earnings red-flag intelligence.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5efe4",
+  "theme_color": "#171614",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
